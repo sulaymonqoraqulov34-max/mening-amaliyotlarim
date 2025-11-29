@@ -1,2 +1,0 @@
-# mening-amaliyotlarim
-amaliyot ishi
